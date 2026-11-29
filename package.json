@@ -1,0 +1,79 @@
+{
+  "name": "@gdkriti/tokens",
+  "version": "0.1.0",
+  "description": "Design tokens for GDkriti: colours, spacing, radius, typography and shadows as CSS variables, TypeScript and a Tailwind preset. Light and dark themes.",
+  "keywords": [
+    "design-tokens",
+    "design-system",
+    "css-variables",
+    "theming",
+    "tailwind",
+    "gdkriti"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GD-0606/gdkriti-tokens.git"
+  },
+  "homepage": "https://github.com/GD-0606/gdkriti-tokens#readme",
+  "bugs": "https://github.com/GD-0606/gdkriti-tokens/issues",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tailwind-preset": {
+      "types": "./dist/tailwind-preset.d.ts",
+      "default": "./dist/tailwind-preset.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./tailwind.css": "./dist/tailwind.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.23.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "clean": "node -e \"for (const d of ['dist','src/generated']) require('node:fs').rmSync(d,{recursive:true,force:true})\"",
+    "generate": "node --experimental-strip-types --no-warnings=ExperimentalWarning build/cli.ts",
+    "build": "pnpm clean && pnpm generate && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "pnpm generate && vitest run",
+    "test:watch": "pnpm generate && vitest",
+    "check": "pnpm build && pnpm typecheck && pnpm lint && pnpm format:check && vitest run",
+    "changeset": "changeset",
+    "release": "pnpm build && changeset publish",
+    "prepublishOnly": "pnpm check"
+  },
+  "peerDependencies": {
+    "tailwindcss": ">=3.4.0 <5"
+  },
+  "peerDependenciesMeta": {
+    "tailwindcss": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.1.0",
+    "@gdkriti/config": "^0.1.0",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

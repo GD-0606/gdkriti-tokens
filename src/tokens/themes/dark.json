@@ -1,0 +1,28 @@
+{
+  "color": {
+    "$type": "color",
+    "background": { "$value": "{palette.gray.950}" },
+    "foreground": { "$value": "{palette.gray.50}" },
+    "surface": { "$value": "{palette.gray.900}" },
+    "muted": { "$value": "{palette.gray.800}" },
+    "muted-foreground": { "$value": "{palette.gray.400}" },
+    "border": { "$value": "{palette.gray.800}" },
+    "input": { "$value": "{palette.gray.700}" },
+    "ring": { "$value": "{palette.indigo.400}" },
+    "primary": { "$value": "{palette.indigo.400}" },
+    "primary-hover": { "$value": "{palette.indigo.300}" },
+    "primary-foreground": { "$value": "{palette.gray.950}" },
+    "success": { "$value": "{palette.green.400}" },
+    "success-foreground": { "$value": "{palette.gray.950}" },
+    "warning": { "$value": "{palette.amber.400}" },
+    "warning-foreground": { "$value": "{palette.gray.950}" },
+    "danger": { "$value": "{palette.red.400}" },
+    "danger-foreground": { "$value": "{palette.gray.950}" }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": { "$value": "0 1px 2px 0 rgb(0 0 0 / 0.4)" },
+    "md": { "$value": "0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5)" },
+    "lg": { "$value": "0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5)" }
+  }
+}

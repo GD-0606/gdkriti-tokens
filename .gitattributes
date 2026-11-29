@@ -1,0 +1,2 @@
+# Always LF in the repo and in the working copy (matches Prettier's endOfLine: "lf").
+* text=auto eol=lf

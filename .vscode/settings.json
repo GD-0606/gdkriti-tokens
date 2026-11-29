@@ -1,0 +1,7 @@
+{
+  // Let VS Code download the Changesets schema (.changeset/config.json) from unpkg.
+  // VS Code merges this with its built-in trusted domains (schemastore etc.).
+  "json.schemaDownload.trustedDomains": {
+    "https://unpkg.com/": true
+  }
+}

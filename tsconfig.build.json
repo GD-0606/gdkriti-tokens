@@ -1,0 +1,13 @@
+{
+  // Compiles the published library: src/*.ts -> dist/*.js + .d.ts
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "types": [],
+    "rootDir": "src",
+    "outDir": "dist",
+    "declaration": true
+  },
+  "include": ["src"]
+}
