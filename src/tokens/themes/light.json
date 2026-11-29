@@ -1,0 +1,29 @@
+{
+  "color": {
+    "$type": "color",
+    "background": { "$value": "{palette.white}" },
+    "foreground": { "$value": "{palette.gray.900}" },
+    "surface": { "$value": "{palette.gray.50}" },
+    "muted": { "$value": "{palette.gray.100}" },
+    "muted-foreground": { "$value": "{palette.gray.600}" },
+    "border": { "$value": "{palette.gray.200}" },
+    "input": { "$value": "{palette.gray.300}" },
+    "ring": { "$value": "{palette.indigo.500}" },
+    "primary": { "$value": "{palette.indigo.600}" },
+    "primary-hover": { "$value": "{palette.indigo.700}" },
+    "primary-foreground": { "$value": "{palette.white}" },
+    "success": { "$value": "{palette.green.700}" },
+    "success-foreground": { "$value": "{palette.white}" },
+    "warning": { "$value": "{palette.amber.500}" },
+    "warning-foreground": { "$value": "{palette.gray.950}" },
+    "danger": { "$value": "{palette.red.600}" },
+    "danger-foreground": { "$value": "{palette.white}" }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "$description": "Shadows live in themes: on a dark background they need more opacity to be visible.",
+    "sm": { "$value": "0 1px 2px 0 rgb(15 23 42 / 0.06)" },
+    "md": { "$value": "0 4px 6px -1px rgb(15 23 42 / 0.1), 0 2px 4px -2px rgb(15 23 42 / 0.1)" },
+    "lg": { "$value": "0 10px 15px -3px rgb(15 23 42 / 0.1), 0 4px 6px -4px rgb(15 23 42 / 0.1)" }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  // Type-checks everything (library, build scripts, tests). Emits nothing.
+  "extends": "@gdkriti/config/tsconfig/base.json",
+  "compilerOptions": {
+    // dist/ runs in Node too (Tailwind loads the preset in Node), so use Node's resolution.
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "noEmit": true,
+    // build/*.ts runs directly with `node --experimental-strip-types`, which needs
+    // `.ts` import paths and only TypeScript syntax that can simply be erased.
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true
+  },
+  // vitest.config.ts is left out on purpose: the @gdkriti/config ESLint preset
+  // type-checks root *.config.ts files with its own default project.
+  "include": ["src", "build", "test"]
+}

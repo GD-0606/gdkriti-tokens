@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: false
+minimumReleaseAgeExclude:
+  - '@gdkriti/config@0.1.0'
+# Don't auto-install optional peers (e.g. tailwindcss): every dependency is explicit.
+autoInstallPeers: false
